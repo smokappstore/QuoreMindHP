@@ -1,5 +1,12 @@
-# Python Code Analysis README
+---
+QUOREMINDHP
+![Python Version](https://img.shields.io/badge/Python-3.9%2B-blue)
+![License](https://img.shields.io/badge/Apache-2.0-green)
+![License](https://img.shields.io/badge/SmokApp-Software-black)
+![GitHub last commit](https://img.shields.io/github/last-commit/YOUR_USERNAME/YOUR_REPOSITORY)
+![GitHub stars](https://img.shields.io/github/stars/smokappstore/QuoreMindHP?style=social)
 
+---
 ## 📜 Summary
 
 The Python script, 'QuoreMindHP v1.0.0', serves as a high-precision framework for implementing advanced mathematical and statistical logic. It leverages the `mpmath` library for arbitrary-precision arithmetic, enabling highly accurate computations in Bayesian inference, statistical analysis (including Mahalanobis distance and Shannon entropy), and the modeling of Probabilistic Reference Noise (PRN). The script includes decorators for performance timing and input validation, and it provides comprehensive demonstrations of its capabilities, highlighting the benefits of high-precision calculations over standard floating-point arithmetic.
